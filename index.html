@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick Tea | Connecting Tea Growers with Best Rates</title>
+    <meta name="description" content="Quick Tea is a digital platform connecting Assam tea garden owners with buyers for transparent, fair trade daily rates.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="light">
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-leaf"></i> 
+                Quick<span>Tea</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#rates">Daily Rates</a></li>
+                <li><a href="#how">How It Works</a></li>
+                <li><a href="#register">Agents</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-btns">
+                <label class="theme-switch" for="checkbox">
+                    <input type="checkbox" id="checkbox" />
+                    <div class="slider"></div>
+                </label>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content reveal">
+                <h1>Connecting Tea Growers with the <span>Best Market Rates</span></h1>
+                <p>Ensuring transparency and fair trade for the Assam tea community. Check daily prices, compare buyers, and sell with confidence.</p>
+                <a href="#rates" class="btn btn-primary">Check Today’s Rates</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Rates Section -->
+    <section id="rates">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Today's Tea Leaf Rates</h2>
+                <p>Updated daily from verified tea agents across Assam.</p>
+            </div>
+            <div class="rates-grid" id="rates-container">
+                <!-- Sample Data (Will be dynamic in script.js) -->
+                <div class="rate-card highest reveal">
+                    <div class="badge">Highest Rate</div>
+                    <h3>Premium Tea Agents</h3>
+                    <div class="info">
+                        <p><i class="fas fa-location-dot"></i> Dibrugarh, Assam</p>
+                        <p class="price">₹52.50<span>/kg</span></p>
+                    </div>
+                    <button class="btn btn-outline" onclick="contactAgent('Premium Tea Agents')">Contact Agent</button>
+                </div>
+                <div class="rate-card reveal">
+                    <h3>Assam Leaf Buyers</h3>
+                    <div class="info">
+                        <p><i class="fas fa-location-dot"></i> Jorhat, Assam</p>
+                        <p class="price">₹48.90<span>/kg</span></p>
+                    </div>
+                    <button class="btn btn-outline" onclick="contactAgent('Assam Leaf Buyers')">Contact Agent</button>
+                </div>
+                <div class="rate-card reveal">
+                    <h3>Valley Tea Corp</h3>
+                    <div class="info">
+                        <p><i class="fas fa-location-dot"></i> Tinsukia, Assam</p>
+                        <p class="price">₹47.20<span>/kg</span></p>
+                    </div>
+                    <button class="btn btn-outline" onclick="contactAgent('Valley Tea Corp')">Contact Agent</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how" class="form-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>How Quick Tea Works</h2>
+                <p>Simple 4step process to get the best value for your harvest.</p>
+            </div>
+            <div class="steps-container">
+                <div class="step reveal">
+                    <div class="step-icon"><i class="fas fa-search-dollar"></i></div>
+                    <h3>Check Rates</h3>
+                    <p>Sellers check real-time daily rates posted by verified agents.</p>
+                </div>
+                <div class="step reveal">
+                    <div class="step-icon"><i class="fas fa-balance-scale"></i></div>
+                    <h3>Compare Prices</h3>
+                    <p>Compare multiple agent prices and locations to find the best match.</p>
+                </div>
+                <div class="step reveal">
+                    <div class="step-icon"><i class="fas fa-comments"></i></div>
+                    <h3>Contact Buyer</h3>
+                    <p>Connect directly with agents via phone or message through our system.</p>
+                </div>
+                <div class="step reveal">
+                    <div class="step-icon"><i class="fas fa-hand-holding-usd"></i></div>
+                    <h3>Sell & Earn</h3>
+                    <p>Complete your sale at the best possible market rate with full transparency.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agents Registration -->
+    <section id="register">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Agent Registration</h2>
+                <p>Join our platform to connect with quality tea leaf sellers.</p>
+            </div>
+            <div class="form-container reveal">
+                <form id="agentForm">
+                    <div class="form-group">
+                        <label>Business/Agent Name</label>
+                        <input type="text" placeholder="Enter your name or business" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Location (Assam District)</label>
+                        <input type="text" placeholder="e.g. Dibrugarh" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Today's Buying Rate (₹ per kg)</label>
+                        <input type="number" step="0.01" placeholder="e.g. 50.00" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Contact Info (Phone/Email)</label>
+                        <input type="text" placeholder="Enter contact details" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Register as Agent</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>About Quick Tea</h2>
+                <p>Empowering the backbone of the tea industry.</p>
+            </div>
+            <div style="text-align: center; max-width: 800px; margin: 0 auto;" class="reveal">
+                <p style="font-size: 1.2rem; margin-bottom: 30px;">
+                    Quick Tea is a dedicated digital platform designed to bring transparency to the Assam tea leaf market. For decades, small garden owners have faced challenges in discovering real-time market rates. Our mission is to bridge this information gap, ensuring every grower gets a fair price for their hard work.
+                </p>
+                <p>
+                    We support the local Assam tea community by fostering direct connections between growers and buyers, promoting fair trade practices, and leveraging technology to simplify commerce.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="form-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Grower Success Stories</h2>
+            </div>
+            <div class="testimonials-slider reveal">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <p>"Quick Tea helped me find a buyer who was paying ₹5 more than my regular local agent. This makes a huge difference at the end of the month!"</p>
+                        <div class="author">- Rajesh Boro, Dibrugarh</div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"Transparency was always missing in our trade. Now I can check the rates from my phone before I even pluck the leaves."</p>
+                        <div class="author">- Sunita Gogoi, Jorhat</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Contact Us</h2>
+                <p>Have questions? We're here to help.</p>
+            </div>
+            <div class="contact-grid reveal">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt" style="color: var(--primary-green)"></i>
+                        <p>GS Road, Guwahati, Assam 781005</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone" style="color: var(--primary-green)"></i>
+                        <p>+91 98765 43210</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope" style="color: var(--primary-green)"></i>
+                        <p>support@quicktea.com</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 style="margin-bottom: 20px;">Quick Tea</h3>
+                    <p>Digitalizing the Assam tea industry for a better, fairer future.</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 20px;">Quick Links</h4>
+                    <ul style="display: flex; flex-direction: column; gap: 10px;">
+                        <li><a href="#rates">Daily Rates</a></li>
+                        <li><a href="#how">How It Works</a></li>
+                        <li><a href="#register">Agent Registration</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 20px;">Follow Us</h4>
+                    <div style="display: flex; gap: 15px; font-size: 1.5rem;">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2024 Quick Tea. All Rights Reserved. Empowering Assam Tea Growers.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
